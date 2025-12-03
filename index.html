@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Water Jug Game with Mugs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>Water Jug Game</h1>
+    <div class="jugs">
+      <div class="jug" id="jug1">
+        <img src="./mug4.png" alt="Jug 1">
+        <div class="water" id="water1"></div>
+        <div class="label">0 / <span id="cap1">4</span> L</div>
+      </div>
+      <div class="jug" id="jug2">
+        <img src="./mug3.png" alt="Jug 2">
+        <div class="water" id="water2"></div>
+        <div class="label">0 / <span id="cap2">3</span> L</div>
+      </div>
+    </div>
+    <div class="controls">
+      <button onclick="fillJug(1)">Fill Jug 1</button>
+      <button onclick="fillJug(2)">Fill Jug 2</button>
+      <button onclick="emptyJug(1)">Empty Jug 1</button>
+      <button onclick="emptyJug(2)">Empty Jug 2</button>
+      <button onclick="pour(1,2)">Pour Jug1 → Jug2</button>
+      <button onclick="pour(2,1)">Pour Jug2 → Jug1</button>
+    </div>
+    <div class="message" id="message"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
